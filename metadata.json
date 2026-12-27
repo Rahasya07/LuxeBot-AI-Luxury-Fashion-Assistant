@@ -1,0 +1,6 @@
+{
+  "name": "LUXEBOT",
+  "description": "Where Luxury Meets Intelligence. Discover iconic handbags, premium beauty products, fine fragrances, and timeless luxury brands with your personal AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
